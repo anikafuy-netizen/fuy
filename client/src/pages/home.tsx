@@ -1,21 +1,39 @@
 import { Hero } from "@/components/hero";
+import { CheckArea } from "@/components/check-area";
 import { LatestOffers } from "@/components/latest-offers";
 import { Stats } from "@/components/stats";
 import { Features } from "@/components/features";
 import { Awards } from "@/components/awards";
 import { PricingCard } from "@/components/pricing-card";
-import { WhyChooseUs } from "@/components/why-choose-us";
-import { HowToOrder } from "@/components/how-to-order";
-import { Testimonials } from "@/components/testimonials";
 import { FAQ } from "@/components/faq";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
 import { ScrollToTop } from "@/components/scroll-to-top";
 import { Phone, Mail, ExternalLink, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
 import logo from "@assets/MyRepublic_NEW_LOGO_(September_2023)_Logo_MyRepublic_Horizonta_1766024513372.png";
+import { useState } from "react";
 
 const plans = [
+  {
+    name: "VELO",
+    speed: "250 Mbps",
+    originalSpeed: "150 Mbps",
+    price: "277.500",
+    isPopular: true,
+    features: ["Streaming 4K", "Gaming stabil", "Free upgrade 6 bulan", "Ideal 9-12 perangkat"],
+  },
+  {
+    name: "NEXUS",
+    speed: "400 Mbps",
+    originalSpeed: "300 Mbps",
+    price: "333.000",
+    features: ["Multi-streaming 4K", "Gaming kompetitif", "Free upgrade 6 bulan", "Ideal 12-18 perangkat"],
+  },
+];
+
+const allPlans = [
   {
     name: "NEO",
     speed: "200 Mbps",
@@ -59,6 +77,9 @@ const plans = [
 ];
 
 export default function Home() {
+  const [showAllPlans, setShowAllPlans] = useState(false);
+  const displayedPlans = showAllPlans ? allPlans : plans;
+
   return (
     <div className="min-h-screen bg-background">
       {/* Header */}
@@ -72,57 +93,67 @@ export default function Home() {
           </div>
           <nav className="hidden md:flex items-center gap-8 text-sm">
             <a href="#pricing" className="hover:text-primary transition-colors font-medium">Paket</a>
-            <a href="#features" className="hover:text-primary transition-colors font-medium">Keunggulan</a>
-            <a href="#how" className="hover:text-primary transition-colors font-medium">Cara Pesan</a>
+            <a href="#faq" className="hover:text-primary transition-colors font-medium">FAQ</a>
             <a href="#about" className="hover:text-primary transition-colors font-medium">Tentang</a>
           </nav>
         </div>
       </header>
 
       <Hero />
+      <CheckArea />
       <LatestOffers />
-      <Stats />
 
       {/* Pricing Section */}
       <section id="pricing" className="py-16 container mx-auto px-4">
-        <div className="text-center mb-12">
+        <div className="text-center mb-8">
           <p className="text-primary font-bold text-sm mb-2">PILIHAN PAKET</p>
-          <h2 className="text-4xl font-bold mb-4">
+          <h2 className="text-4xl font-bold mb-3">
             Paket Internet MyRepublic
           </h2>
-          <p className="text-muted-foreground">
+          <p className="text-muted-foreground mb-2">
             Harga sudah termasuk PPN & Flat selama 24 bulan
+          </p>
+          <p className="text-sm text-orange-600 font-semibold bg-orange-50 px-4 py-2 rounded-lg inline-block">
+            ⚠️ Ketersediaan jaringan berbeda di setiap lokasi. Cek area wajib dikonfirmasi langsung oleh Account Executive.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-          {plans.map((plan, index) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-8">
+          {displayedPlans.map((plan, index) => (
             <PricingCard key={index} plan={plan} index={index} />
           ))}
         </div>
+
+        {!showAllPlans && (
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            className="text-center"
+          >
+            <Button 
+              onClick={() => setShowAllPlans(true)}
+              variant="outline"
+              size="lg"
+              className="border-2"
+            >
+              Lihat Semua Paket (6 Paket)
+            </Button>
+          </motion.div>
+        )}
       </section>
 
       {/* Features Section */}
-      <section id="features">
+      <section>
         <Features />
       </section>
 
       {/* Awards Section */}
       <Awards />
 
-      {/* Why Choose Us Section */}
-      <WhyChooseUs />
-
-      {/* How to Order Section */}
-      <section id="how">
-        <HowToOrder />
-      </section>
-
-      {/* Testimonials Section */}
-      <Testimonials />
-
       {/* FAQ Section */}
-      <FAQ />
+      <section id="faq">
+        <FAQ />
+      </section>
 
       {/* CTA Section */}
       <CTASection />
@@ -156,7 +187,7 @@ export default function Home() {
                   Hubungi Kami
                 </h3>
                 <Button 
-                  onClick={() => window.open('https://wa.me/6283128613838', '_blank')}
+                  onClick={() => window.open('https://wa.me/6283128613838?text=Halo%2C%20saya%20ingin%20tanya%20tentang%20MyRepublic%20di%20Kebumen', '_blank')}
                   className="w-full bg-primary hover:bg-primary/90 font-bold mb-2"
                   size="sm"
                 >
@@ -197,7 +228,10 @@ export default function Home() {
                   Layanan
                 </h3>
                 <p className="text-sm text-muted-foreground">
-                  Tersedia di seluruh wilayah Kebumen dan sekitarnya
+                  Tersedia di seluruh wilayah Kebumen dan sekitarnya*
+                </p>
+                <p className="text-xs text-muted-foreground mt-2">
+                  *Ketersediaan berbeda per lokasi. Hubungi AE untuk pengecekan spesifik.
                 </p>
               </div>
             </div>
