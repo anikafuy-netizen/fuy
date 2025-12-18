@@ -68,7 +68,7 @@ export function Hero() {
           <div className="inline-flex items-center gap-2 px-4 py-3 rounded-lg bg-primary/5 border border-primary/20">
             <span className="text-lg">🔍</span>
             <span className="text-sm md:text-base font-semibold text-foreground">
-              Cek Area & Promo Langsung bersama Account Executive Resmi MyRepublic Kebumen
+              Tanya langsung dengan tim kami untuk cek area & penawaran terbaik
             </span>
           </div>
         </motion.div>

@@ -8,7 +8,7 @@ const offers = [
     icon: Zap,
     title: "Free Upgrade Speed 6 Bulan",
     shortDescription: "Upgrade gratis ke kecepatan lebih tinggi untuk 6 bulan pertama.",
-    fullDescription: "Upgrade kecepatan gratis selama 6 bulan pertama setelah instalasi aktif. Setelah periode promo berakhir, kecepatan kembali ke paket awal. Ini adalah kesempatan bagus untuk mencoba kecepatan yang lebih tinggi.",
+    fullDescription: "Nikmati kecepatan lebih tinggi selama 6 bulan tanpa biaya tambahan. Setelah periode ini, Anda bisa memilih untuk upgrade atau kembali ke paket awal.",
     color: "from-yellow-400 to-orange-400",
     colorBg: "from-yellow-500/10 to-orange-500/10",
     colorBorder: "border-yellow-500/30"
@@ -17,7 +17,7 @@ const offers = [
     icon: Gift,
     title: "Gratis Instalasi",
     shortDescription: "Pemasangan teknisi profesional tanpa biaya tambahan untuk Anda.",
-    fullDescription: "Bebas biaya pemasangan untuk area yang memenuhi syarat teknis. Instalasi dilakukan oleh teknisi resmi MyRepublic dengan standar profesional. Ketersediaan tergantung lokasi, pastikan dengan Account Executive terlebih dahulu.",
+    fullDescription: "Pemasangan gratis oleh teknisi berpengalaman untuk area yang memenuhi syarat teknis. Ketersediaan berbeda per lokasi, hubungi tim kami untuk konfirmasi.",
     color: "from-pink-400 to-rose-400",
     colorBg: "from-pink-500/10 to-rose-500/10",
     colorBorder: "border-pink-500/30"
@@ -26,7 +26,7 @@ const offers = [
     icon: TrendingUp,
     title: "Harga Flat 24 Bulan",
     shortDescription: "Harga tetap stabil selama 24 bulan, tidak ada kenaikan tarif.",
-    fullDescription: "Harga bulanan tetap selama 24 bulan masa kontrak. Tidak ada kenaikan tarif selama periode tersebut. Ini memberikan kepastian biaya untuk perencanaan keuangan Anda.",
+    fullDescription: "Harga transparan tanpa ada kenaikan tarif selama 24 bulan. Anggaran Anda terlindungi dengan komitmen harga yang jelas.",
     color: "from-purple-400 to-indigo-400",
     colorBg: "from-purple-500/10 to-indigo-500/10",
     colorBorder: "border-purple-500/30"
