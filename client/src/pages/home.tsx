@@ -1,8 +1,9 @@
 import { Hero } from "@/components/hero";
 import { Features } from "@/components/features";
 import { PricingCard } from "@/components/pricing-card";
-import { Globe, Phone, MapPin, Mail, Github, ExternalLink } from "lucide-react";
+import { Phone, MapPin, Mail, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logo from "@assets/MyRepublic_NEW_LOGO_(September_2023)_Logo_MyRepublic_Horizonta_1766024513372.png";
 
 const plans = [
   {
@@ -52,14 +53,11 @@ export default function Home() {
     <div className="min-h-screen bg-background">
       {/* Header */}
       <header className="sticky top-0 z-50 border-b border-border/50 bg-background/95 backdrop-blur-sm">
-        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="h-8 w-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center font-bold">
-              MR
-            </div>
-            <div>
-              <h1 className="font-bold text-lg">MyRepublic</h1>
-              <p className="text-xs text-muted-foreground">Kebumen</p>
+        <div className="container mx-auto px-4 py-3 flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <img src={logo} alt="MyRepublic Logo" className="h-12" />
+            <div className="hidden sm:block">
+              <p className="text-xs text-muted-foreground font-medium">Cabang Kebumen</p>
             </div>
           </div>
           <nav className="hidden md:flex items-center gap-8 text-sm">
@@ -135,7 +133,7 @@ export default function Home() {
 
               <div>
                 <h3 className="font-bold mb-4 flex items-center gap-2">
-                  <Globe className="h-5 w-5 text-primary" />
+                  <Mail className="h-5 w-5 text-primary" />
                   Website Resmi
                 </h3>
                 <div className="space-y-2 text-sm">
