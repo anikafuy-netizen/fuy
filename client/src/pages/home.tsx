@@ -16,7 +16,7 @@ const plans = [
     speed: "200 Mbps",
     originalSpeed: "100 Mbps",
     price: "233.100",
-    features: ["Streaming HD", "Browsing cepat", "Free upgrade 6 bulan", "Ideal 2-4 perangkat"],
+    features: ["Streaming HD", "Browsing cepat", "Free upgrade 6 bulan", "Ideal 6-9 perangkat"],
   },
   {
     name: "VELO",
@@ -24,32 +24,32 @@ const plans = [
     originalSpeed: "150 Mbps",
     price: "277.500",
     isPopular: true,
-    features: ["Streaming 4K", "Gaming stabil", "Free upgrade 6 bulan", "Ideal 4-6 perangkat"],
+    features: ["Streaming 4K", "Gaming stabil", "Free upgrade 6 bulan", "Ideal 9-12 perangkat"],
   },
   {
     name: "NEXUS",
     speed: "400 Mbps",
     originalSpeed: "300 Mbps",
     price: "333.000",
-    features: ["Multi-streaming 4K", "Gaming kompetitif", "Free upgrade 6 bulan", "Ideal 6-10 perangkat"],
+    features: ["Multi-streaming 4K", "Gaming kompetitif", "Free upgrade 6 bulan", "Ideal 12-18 perangkat"],
   },
   {
     name: "PRIME",
     speed: "500 Mbps",
     price: "555.000",
-    features: ["Smart home ready", "Streaming 8K", "Upload file besar", "Ideal 8-15 perangkat"],
+    features: ["Smart home ready", "Streaming 8K", "Upload file besar", "Ideal 15-25 perangkat"],
   },
   {
     name: "WONDER",
     speed: "750 Mbps",
     price: "721.000",
-    features: ["Ultra high speed", "Content creator", "Live streaming 4K", "Ideal 15-20 perangkat"],
+    features: ["Ultra high speed", "Content creator", "Live streaming 4K", "Ideal 20-30 perangkat"],
   },
   {
     name: "ULTRA",
     speed: "1 Gbps",
     price: "943.500",
-    features: ["Kecepatan maksimal", "Tanpa kompromi", "Bisnis & profesional", "Ideal 25+ perangkat"],
+    features: ["Kecepatan maksimal", "Tanpa kompromi", "Bisnis & profesional", "Ideal 30+ perangkat"],
   },
 ];
 
