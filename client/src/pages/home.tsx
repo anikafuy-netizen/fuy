@@ -9,6 +9,7 @@ import { FAQ } from "@/components/faq";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
 import { ScrollToTop } from "@/components/scroll-to-top";
+import { StickyWhatsApp } from "@/components/sticky-whatsapp";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Phone, Mail, ExternalLink, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -190,13 +191,10 @@ export default function Home() {
                   <Phone className="h-5 w-5 text-primary" />
                   Hubungi Kami
                 </h3>
-                <Button 
-                  onClick={() => window.open('https://wa.me/6283128613838?text=Halo%2C%20saya%20ingin%20tanya%20tentang%20MyRepublic%20di%20Kebumen', '_blank')}
-                  className="w-full bg-primary hover:bg-primary/90 font-bold mb-2"
-                  size="sm"
-                >
-                  Chat WhatsApp: +62 831-2861-3838
-                </Button>
+                <div className="p-3 rounded-lg bg-primary/5 border border-primary/20 text-sm">
+                  <p className="font-semibold text-foreground mb-1">WhatsApp</p>
+                  <p className="text-muted-foreground">+62 831-2861-3838</p>
+                </div>
               </div>
 
               <div>
@@ -248,6 +246,9 @@ export default function Home() {
 
       {/* Scroll to Top */}
       <ScrollToTop />
+
+      {/* Sticky WhatsApp Button */}
+      <StickyWhatsApp />
     </div>
   );
 }
