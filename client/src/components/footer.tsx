@@ -1,6 +1,5 @@
 import { ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import sinarmasLogo from "@assets/images_1766025869664.png";
 
 export function Footer() {
   return (
@@ -31,10 +30,10 @@ export function Footer() {
           </div>
           <div>
             <h4 className="font-bold mb-4">Info</h4>
-            <p className="text-sm text-muted-foreground mb-4">
-              Cabang Kebumen
-            </p>
-            <img src={sinarmasLogo} alt="MyRepublic Member of Sinarmas" className="h-16 object-contain" />
+            <div className="space-y-2 text-sm text-muted-foreground">
+              <p>Cabang Kebumen</p>
+              <p className="font-semibold text-foreground">Member of Sinarmas</p>
+            </div>
           </div>
         </div>
         
