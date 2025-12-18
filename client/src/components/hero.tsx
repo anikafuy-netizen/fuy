@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { MessageCircle, Zap } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 
 export function Hero() {
   const handleWhatsApp = () => {
-    window.open("https://wa.me/6283128613838?text=Halo%2C%20saya%20tertarik%20dengan%20paket%20internet%20MyRepublic", "_blank");
+    window.open("https://wa.me/6283128613838?text=Halo%2C%20saya%20ingin%20cek%20area%20tercover%20dan%20paket%20MyRepublic%20di%20Kebumen", "_blank");
   };
 
   return (
@@ -40,33 +40,33 @@ export function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.4, duration: 0.6 }}
-          className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto mb-12 font-light"
+          className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto mb-4 font-light"
         >
           Kecepatan hingga <strong className="text-primary">1 Gbps</strong>, unlimited kuota, dan harga yang bersahabat untuk Kebumen.
+        </motion.p>
+
+        <motion.p
+          initial={{ opacity: 0, y: 10 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.5, duration: 0.6 }}
+          className="text-base md:text-lg text-primary font-semibold mb-10"
+        >
+          Konfirmasi Langsung oleh Account Executive Resmi MyRepublic Kebumen
         </motion.p>
 
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6, duration: 0.6 }}
-          className="flex flex-col sm:flex-row gap-4 justify-center"
+          className="flex flex-col gap-3 justify-center max-w-sm mx-auto"
         >
           <Button 
             size="lg" 
             onClick={handleWhatsApp}
-            className="bg-primary hover:bg-primary/90 font-bold text-base h-12 px-8 rounded-lg shadow-lg hover:shadow-xl transition-all"
+            className="bg-primary hover:bg-primary/90 font-bold text-base h-14 px-8 rounded-lg shadow-lg hover:shadow-xl transition-all text-lg w-full"
           >
-            <MessageCircle className="mr-2 h-5 w-5" />
-            Chat WhatsApp Sekarang
-          </Button>
-          <Button 
-            size="lg" 
-            variant="outline"
-            className="font-bold text-base h-12 px-8 rounded-lg border-2 hover:bg-primary/5"
-            onClick={() => document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })}
-          >
-            <Zap className="mr-2 h-5 w-5" />
-            Lihat Paket
+            <MessageCircle className="mr-2 h-6 w-6" />
+            Cek Area Tercover via WhatsApp
           </Button>
         </motion.div>
 

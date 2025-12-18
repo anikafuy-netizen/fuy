@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { MessageCircle, Zap } from "lucide-react";
+import { MessageCircle } from "lucide-react";
 
 export function CTASection() {
   return (
@@ -15,10 +15,10 @@ export function CTASection() {
           className="text-center text-white max-w-2xl mx-auto"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Jangan Tunda Lagi!
+            Siap untuk Upgrade Internet?
           </h2>
           <p className="text-lg text-white/90 mb-8">
-            Dapatkan internet super cepat dengan promo spesial akhir tahun. Gratis instalasi dan upgrade speed 6 bulan!
+            Hubungi Account Executive kami untuk konfirmasi area tercover, paket yang tepat, dan penawaran spesial Anda.
           </p>
           
           <motion.div
@@ -29,20 +29,11 @@ export function CTASection() {
           >
             <Button
               size="lg"
-              onClick={() => window.open('https://wa.me/6283128613838', '_blank')}
-              className="bg-white text-primary hover:bg-white/90 font-bold text-base"
+              onClick={() => window.open('https://wa.me/6283128613838?text=Halo%2C%20saya%20ingin%20bertanya%20tentang%20MyRepublic%20di%20Kebumen', '_blank')}
+              className="bg-white text-primary hover:bg-white/90 font-bold text-base h-12 px-8"
             >
               <MessageCircle className="mr-2 h-5 w-5" />
-              Chat Sekarang
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              className="border-white text-white hover:bg-white/10 font-bold text-base"
-              onClick={() => document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })}
-            >
-              <Zap className="mr-2 h-5 w-5" />
-              Lihat Paket
+              Tanya AE Resmi Kebumen
             </Button>
           </motion.div>
 

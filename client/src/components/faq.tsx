@@ -4,28 +4,20 @@ import { useState } from "react";
 
 const faqs = [
   {
-    question: "Berapa lama proses instalasi?",
-    answer: "Proses instalasi biasanya memakan waktu 1-2 hari kerja setelah verifikasi data. Teknisi kami akan menghubungi Anda untuk menjadwalkan waktu yang tepat."
+    question: "Apakah semua wilayah Kebumen sudah tercover?",
+    answer: "Belum semua area terjangkau. Setiap lokasi memiliki status ketersediaan yang berbeda. Silakan hubungi Account Executive MyRepublic Kebumen untuk pengecekan sesuai alamat spesifik Anda. Tim kami akan melakukan verifikasi langsung ke sistem."
   },
   {
-    question: "Apakah ada biaya tambahan?",
-    answer: "Tidak ada biaya tersembunyi. Harga sudah termasuk PPN dan flat selama 24 bulan. Instalasi juga gratis untuk pelanggan baru."
+    question: "Berapa lama proses instalasi setelah area dikonfirmasi?",
+    answer: "Proses instalasi biasanya memakan waktu 1-2 hari kerja setelah verifikasi data dan pembayaran. Teknisi profesional kami akan menghubungi Anda untuk menjadwalkan waktu yang tepat."
   },
   {
-    question: "Berapa kecepatan internet yang saya dapatkan?",
-    answer: "Kecepatan tergantung paket yang Anda pilih, mulai dari 200 Mbps hingga 1 Gbps. Semua paket menjamin kecepatan 1:1 (upload = download)."
+    question: "Apakah ada biaya tersembunyi?",
+    answer: "Tidak ada biaya tersembunyi. Harga sudah termasuk PPN dan flat selama 24 bulan. Instalasi juga gratis untuk pelanggan baru. Semua biaya sudah dijelaskan di awal."
   },
   {
-    question: "Apa jika internet putus/bermasalah?",
-    answer: "Hubungi tim support kami melalui WhatsApp atau telepon. Support kami siap 24/7 untuk membantu dan troubleshoot masalah Anda."
-  },
-  {
-    question: "Apakah bisa upgrade paket di tengah kontrak?",
-    answer: "Tentu bisa! Anda dapat upgrade paket kapan saja dengan menghubungi Account Executive kami. Selisih harga akan dihitung proporsional."
-  },
-  {
-    question: "Daerah mana saja yang terjangkau?",
-    answer: "MyRepublic telah menjangkau lebih dari 50 area di seluruh Indonesia termasuk Kebumen. Cek ketersediaan dengan chat WhatsApp kami."
+    question: "Bagaimana jika internet bermasalah?",
+    answer: "Hubungi tim support kami melalui WhatsApp atau telepon. Support kami siap 24/7 untuk membantu troubleshoot masalah Anda dengan cepat dan profesional."
   }
 ];
 
@@ -37,10 +29,10 @@ export function FAQ() {
       <div className="text-center mb-12">
         <p className="text-primary font-bold text-sm mb-2">PERTANYAAN UMUM</p>
         <h2 className="text-3xl md:text-4xl font-bold mb-4">
-          Frequently Asked Questions
+          FAQ
         </h2>
         <p className="text-muted-foreground max-w-2xl mx-auto">
-          Temukan jawaban atas pertanyaan umum tentang layanan MyRepublic Kebumen.
+          Jawaban atas pertanyaan yang sering diajukan tentang MyRepublic Kebumen.
         </p>
       </div>
 
@@ -60,7 +52,7 @@ export function FAQ() {
             >
               <span>{faq.question}</span>
               <ChevronDown
-                className={`h-5 w-5 text-primary transition-transform ${
+                className={`h-5 w-5 text-primary transition-transform flex-shrink-0 ${
                   openIndex === index ? "rotate-180" : ""
                 }`}
               />
@@ -70,7 +62,7 @@ export function FAQ() {
                 initial={{ opacity: 0, height: 0 }}
                 animate={{ opacity: 1, height: "auto" }}
                 exit={{ opacity: 0, height: 0 }}
-                className="px-4 pb-4 text-muted-foreground border-t border-border/50"
+                className="px-4 pb-4 text-muted-foreground border-t border-border/50 text-sm"
               >
                 {faq.answer}
               </motion.div>
