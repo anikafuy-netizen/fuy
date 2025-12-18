@@ -1,26 +1,26 @@
 import { motion } from "framer-motion";
-import { Users, Zap, MapPin, TrendingUp } from "lucide-react";
+import { Users, TrendingUp, Globe, Zap } from "lucide-react";
 
 const stats = [
   {
     icon: Users,
-    value: "10,000+",
-    label: "Pelanggan Puas"
-  },
-  {
-    icon: Zap,
-    value: "99.9%",
-    label: "Uptime Network"
-  },
-  {
-    icon: MapPin,
-    value: "50+ Area",
-    label: "Jangkauan Layanan"
+    value: "1 Juta+",
+    label: "Pelanggan Aktif"
   },
   {
     icon: TrendingUp,
-    value: "#1",
-    label: "Provider Terpercaya"
+    value: "99.9%",
+    label: "Network Availability"
+  },
+  {
+    icon: Globe,
+    value: "100%",
+    label: "Fiber Optic"
+  },
+  {
+    icon: Zap,
+    value: "1:1",
+    label: "Simetris Upload/Download"
   }
 ];
 

@@ -1,6 +1,7 @@
 import { Hero } from "@/components/hero";
 import { Stats } from "@/components/stats";
 import { Features } from "@/components/features";
+import { Awards } from "@/components/awards";
 import { PricingCard } from "@/components/pricing-card";
 import { HowToOrder } from "@/components/how-to-order";
 import { Testimonials } from "@/components/testimonials";
@@ -101,6 +102,9 @@ export default function Home() {
         <Features />
       </section>
 
+      {/* Awards Section */}
+      <Awards />
+
       {/* How to Order Section */}
       <section id="how">
         <HowToOrder />
@@ -126,7 +130,7 @@ export default function Home() {
                   <strong className="text-foreground">MyRepublic Kebumen</strong> adalah mitra resmi penyedia internet fiber optic terpercaya di Kebumen.
                 </p>
                 <p>
-                  Kami menyediakan solusi internet berkualitas tinggi dengan teknologi terdepan dan harga yang kompetitif untuk rumah dan bisnis Anda.
+                  Kami menyediakan solusi internet berkualitas tinggi dengan teknologi terdepan dan harga yang kompetitif untuk rumah dan bisnis Anda. Komitmen kami adalah memberikan layanan terbaik dengan 100% fiber optic dan unlimited internet.
                 </p>
                 <div className="pt-4 space-y-3 text-sm">
                   <div>
@@ -200,7 +204,7 @@ export default function Home() {
             <div>
               <h4 className="font-bold mb-4">MyRepublic Kebumen</h4>
               <p className="text-sm text-muted-foreground">
-                Partner resmi penyedia internet fiber optic terbaik di Kebumen.
+                Partner resmi penyedia internet fiber optic terbaik di Kebumen dengan teknologi 100% fiber optic dan unlimited internet.
               </p>
             </div>
             <div>
