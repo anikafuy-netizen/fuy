@@ -1,13 +1,16 @@
 import { Hero } from "@/components/hero";
+import { LatestOffers } from "@/components/latest-offers";
 import { Stats } from "@/components/stats";
 import { Features } from "@/components/features";
 import { Awards } from "@/components/awards";
 import { PricingCard } from "@/components/pricing-card";
+import { WhyChooseUs } from "@/components/why-choose-us";
 import { HowToOrder } from "@/components/how-to-order";
 import { Testimonials } from "@/components/testimonials";
 import { FAQ } from "@/components/faq";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
+import { ScrollToTop } from "@/components/scroll-to-top";
 import { Phone, Mail, ExternalLink, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@assets/MyRepublic_NEW_LOGO_(September_2023)_Logo_MyRepublic_Horizonta_1766024513372.png";
@@ -61,22 +64,23 @@ export default function Home() {
       {/* Header */}
       <header className="sticky top-0 z-50 border-b border-border/50 bg-background/95 backdrop-blur-sm">
         <div className="container mx-auto px-4 py-3 flex items-center justify-between">
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
             <img src={logo} alt="MyRepublic Logo" className="h-12" />
             <div className="hidden sm:block">
               <p className="text-xs text-muted-foreground font-medium">Cabang Kebumen</p>
             </div>
           </div>
           <nav className="hidden md:flex items-center gap-8 text-sm">
-            <a href="#pricing" className="hover:text-primary transition-colors">Paket</a>
-            <a href="#features" className="hover:text-primary transition-colors">Keunggulan</a>
-            <a href="#how" className="hover:text-primary transition-colors">Cara Pesan</a>
-            <a href="#about" className="hover:text-primary transition-colors">Tentang</a>
+            <a href="#pricing" className="hover:text-primary transition-colors font-medium">Paket</a>
+            <a href="#features" className="hover:text-primary transition-colors font-medium">Keunggulan</a>
+            <a href="#how" className="hover:text-primary transition-colors font-medium">Cara Pesan</a>
+            <a href="#about" className="hover:text-primary transition-colors font-medium">Tentang</a>
           </nav>
         </div>
       </header>
 
       <Hero />
+      <LatestOffers />
       <Stats />
 
       {/* Pricing Section */}
@@ -105,6 +109,9 @@ export default function Home() {
 
       {/* Awards Section */}
       <Awards />
+
+      {/* Why Choose Us Section */}
+      <WhyChooseUs />
 
       {/* How to Order Section */}
       <section id="how">
@@ -200,6 +207,9 @@ export default function Home() {
 
       {/* Footer */}
       <Footer />
+
+      {/* Scroll to Top */}
+      <ScrollToTop />
     </div>
   );
 }
