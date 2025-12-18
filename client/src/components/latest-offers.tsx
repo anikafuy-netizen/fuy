@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from "framer-motion";
-import { Zap, Gift, TrendingUp, ChevronDown, MessageCircle } from "lucide-react";
+import { Zap, Gift, TrendingUp, ChevronDown } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useState } from "react";
 
@@ -35,10 +35,6 @@ const offers = [
 
 export function LatestOffers() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
-
-  const handleWhatsApp = () => {
-    window.open("https://wa.me/6283128613838?text=Halo%2C%20saya%20ingin%20tanya%20lebih%20lanjut%20tentang%20promo%20MyRepublic", "_blank");
-  };
 
   return (
     <section className="py-16 container mx-auto px-4">
@@ -93,17 +89,9 @@ export function LatestOffers() {
                   className={`border-t bg-gradient-to-br ${offer.colorBg}`}
                 >
                   <div className="p-6 md:p-8">
-                    <p className="text-muted-foreground text-sm leading-relaxed mb-6">
+                    <p className="text-muted-foreground text-sm leading-relaxed">
                       {offer.fullDescription}
                     </p>
-                    <Button 
-                      onClick={handleWhatsApp}
-                      size="sm"
-                      className="w-full bg-primary hover:bg-primary/90 text-white font-semibold transition-all flex items-center justify-center gap-2"
-                    >
-                      <MessageCircle className="h-4 w-4" />
-                      Tanya via WhatsApp
-                    </Button>
                   </div>
                 </motion.div>
               )}
@@ -119,7 +107,7 @@ export function LatestOffers() {
         className="mt-10 p-4 rounded-lg bg-primary/5 border border-primary/20 text-center"
       >
         <p className="text-sm text-muted-foreground">
-          💡 <span className="font-semibold text-foreground">Tips:</span> Klik "Info Lebih Lanjut" untuk melihat detail lengkap setiap promo dan syarat & ketentuan.
+          💡 <span className="font-semibold text-foreground">Tips:</span> Klik "Info Lebih Lanjut" untuk melihat detail lengkap setiap promo. Gunakan tombol di bawah untuk mendaftar.
         </p>
       </motion.div>
     </section>
