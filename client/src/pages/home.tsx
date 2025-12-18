@@ -176,12 +176,6 @@ export default function Home() {
                 <p>
                   Kami menyediakan solusi internet berkualitas tinggi dengan teknologi terdepan dan harga yang kompetitif untuk rumah dan bisnis Anda. Komitmen kami adalah memberikan layanan terbaik dengan 100% fiber optic dan unlimited internet.
                 </p>
-                <div className="pt-4 space-y-3 text-sm">
-                  <div>
-                    <p className="font-bold text-foreground">Dikelola oleh:</p>
-                    <p>Account Executive Cabang Kebumen</p>
-                  </div>
-                </div>
               </div>
             </div>
 
@@ -189,11 +183,28 @@ export default function Home() {
               <div>
                 <h3 className="font-bold mb-4 flex items-center gap-2">
                   <Phone className="h-5 w-5 text-primary" />
-                  Hubungi Kami
+                  Kontak Kami
                 </h3>
-                <div className="p-3 rounded-lg bg-primary/5 border border-primary/20 text-sm">
-                  <p className="font-semibold text-foreground mb-1">WhatsApp</p>
-                  <p className="text-muted-foreground">+62 831-2861-3838</p>
+                <div className="space-y-3 text-sm">
+                  <div>
+                    <p className="text-muted-foreground mb-2">Hubungi Account Executive Resmi:</p>
+                    <a 
+                      href="https://wa.me/6283128613838"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="font-semibold text-primary hover:text-primary/80 transition-colors"
+                    >
+                      WhatsApp: +62 831-2861-3838
+                    </a>
+                  </div>
+                  <div className="pt-2 border-t border-border/50">
+                    <p className="text-xs text-muted-foreground">
+                      ⏰ Jam layanan: 08:00 - 21:00 (Setiap hari)
+                    </p>
+                    <p className="text-xs text-muted-foreground mt-1">
+                      📍 Cabang Kebumen - Member of Sinarmas
+                    </p>
+                  </div>
                 </div>
               </div>
 
@@ -203,38 +214,26 @@ export default function Home() {
                   Website Resmi
                 </h3>
                 <div className="space-y-2 text-sm">
-                  <Button 
-                    variant="outline" 
-                    size="sm"
-                    className="w-full justify-start"
-                    onClick={() => window.open('https://www.myrepublic.co.id', '_blank')}
+                  <a 
+                    href="https://www.myrepublic.co.id"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary hover:text-primary/80 transition-colors inline-flex items-center gap-1"
                   >
-                    <ExternalLink className="h-4 w-4 mr-2" />
+                    <ExternalLink className="h-3 w-3" />
                     www.myrepublic.co.id
-                  </Button>
-                  <Button 
-                    variant="outline" 
-                    size="sm"
-                    className="w-full justify-start"
-                    onClick={() => window.open('https://wifiterbaikkebumen.online', '_blank')}
+                  </a>
+                  <br />
+                  <a 
+                    href="https://wifiterbaikkebumen.online"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-primary hover:text-primary/80 transition-colors inline-flex items-center gap-1"
                   >
-                    <ExternalLink className="h-4 w-4 mr-2" />
+                    <ExternalLink className="h-3 w-3" />
                     wifiterbaikkebumen.online
-                  </Button>
+                  </a>
                 </div>
-              </div>
-
-              <div>
-                <h3 className="font-bold mb-4 flex items-center gap-2">
-                  <MapPin className="h-5 w-5 text-primary" />
-                  Layanan
-                </h3>
-                <p className="text-sm text-muted-foreground">
-                  Tersedia di seluruh wilayah Kebumen dan sekitarnya*
-                </p>
-                <p className="text-xs text-muted-foreground mt-2">
-                  *Ketersediaan berbeda per lokasi. Hubungi AE untuk pengecekan spesifik.
-                </p>
               </div>
             </div>
           </div>
