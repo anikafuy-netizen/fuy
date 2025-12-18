@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
-import { MessageCircle } from "lucide-react";
+import { MessageCircle, Zap } from "lucide-react";
 
 export function Hero() {
   const handleWhatsApp = () => {
@@ -8,44 +8,86 @@ export function Hero() {
   };
 
   return (
-    <div className="relative py-24 bg-gradient-to-br from-primary/5 via-background to-background overflow-hidden">
-      <div className="container mx-auto px-4 text-center">
-        <motion.div
-          initial={{ opacity: 0, y: -20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
-          className="mb-8"
-        >
-          <h1 className="text-5xl md:text-6xl font-black tracking-tight mb-4">
-            Internet Terbaik di <span className="text-primary">Kebumen</span>
-          </h1>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            Kecepatan super cepat dengan harga terjangkau. Gratis instalasi untuk pelanggan baru.
-          </p>
-        </motion.div>
+    <div className="relative py-32 bg-gradient-to-br from-primary/10 via-background to-primary/5 overflow-hidden">
+      {/* Decorative elements */}
+      <div className="absolute inset-0 opacity-30">
+        <div className="absolute top-20 right-10 h-40 w-40 bg-primary/20 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-20 left-10 h-40 w-40 bg-primary/20 rounded-full blur-3xl"></div>
+      </div>
 
+      <div className="container mx-auto px-4 text-center relative z-10">
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ delay: 0.2 }}
-          className="flex gap-4 justify-center"
+          transition={{ duration: 0.5 }}
+          className="mb-6"
+        >
+          <span className="inline-block px-4 py-2 rounded-full bg-primary/10 border border-primary/20 text-primary font-bold text-sm">
+            🎉 Promo Akhir Tahun 2025 - Gratis Instalasi & Upgrade Speed!
+          </span>
+        </motion.div>
+
+        <motion.h1
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.2, duration: 0.8 }}
+          className="text-5xl md:text-6xl lg:text-7xl font-black tracking-tight mb-6 leading-tight"
+        >
+          Internet Fiber Optic <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary to-purple-600">Super Cepat</span>
+        </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.4, duration: 0.6 }}
+          className="text-xl md:text-2xl text-muted-foreground max-w-2xl mx-auto mb-12 font-light"
+        >
+          Kecepatan hingga <strong className="text-primary">1 Gbps</strong>, unlimited kuota, dan harga yang bersahabat untuk Kebumen.
+        </motion.p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ delay: 0.6, duration: 0.6 }}
+          className="flex flex-col sm:flex-row gap-4 justify-center"
         >
           <Button 
             size="lg" 
             onClick={handleWhatsApp}
-            className="bg-primary hover:bg-primary/90 font-bold"
+            className="bg-primary hover:bg-primary/90 font-bold text-base h-12 px-8 rounded-lg shadow-lg hover:shadow-xl transition-all"
           >
             <MessageCircle className="mr-2 h-5 w-5" />
-            Chat WhatsApp
+            Chat WhatsApp Sekarang
           </Button>
           <Button 
             size="lg" 
             variant="outline"
-            className="font-bold"
+            className="font-bold text-base h-12 px-8 rounded-lg border-2 hover:bg-primary/5"
             onClick={() => document.getElementById('pricing')?.scrollIntoView({ behavior: 'smooth' })}
           >
+            <Zap className="mr-2 h-5 w-5" />
             Lihat Paket
           </Button>
+        </motion.div>
+
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.8 }}
+          className="mt-12 flex flex-col sm:flex-row justify-center gap-6 text-sm"
+        >
+          <div className="flex items-center gap-2">
+            <div className="h-2 w-2 rounded-full bg-green-500"></div>
+            <span>100% Fiber Optic</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <div className="h-2 w-2 rounded-full bg-green-500"></div>
+            <span>Unlimited Internet</span>
+          </div>
+          <div className="flex items-center gap-2">
+            <div className="h-2 w-2 rounded-full bg-green-500"></div>
+            <span>Gratis Instalasi</span>
+          </div>
         </motion.div>
       </div>
     </div>
