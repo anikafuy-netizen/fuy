@@ -38,40 +38,37 @@
   --font-display: 'Montserrat', sans-serif;
 }
 
-/* Light Mode (Default) - Festive/Tech Theme */
+/* Light Mode - Professional minimalist theme */
 :root {
-  /* Purple Brand Base */
-  --background: 280 50% 98%;
-  --foreground: 280 40% 10%;
+  --background: 0 0% 99%;
+  --foreground: 220 13% 13%;
 
   --card: 0 0% 100%;
-  --card-foreground: 280 40% 10%;
+  --card-foreground: 220 13% 13%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 280 40% 10%;
+  --popover-foreground: 220 13% 13%;
 
-  /* Vibrant Purple for Primary */
-  --primary: 275 80% 45%;
+  --primary: 270 84% 55%;
   --primary-foreground: 0 0% 100%;
 
-  /* Gold/Yellow for Secondary/Promo */
   --secondary: 45 95% 55%;
   --secondary-foreground: 30 50% 15%;
 
-  --muted: 280 20% 96%;
-  --muted-foreground: 280 10% 40%;
+  --muted: 220 13% 91%;
+  --muted-foreground: 220 9% 46%;
 
-  --accent: 340 85% 55%; /* Red/Magenta for "Hot" items */
+  --accent: 340 85% 55%;
   --accent-foreground: 0 0% 100%;
 
   --destructive: 0 84.2% 60.2%;
   --destructive-foreground: 0 0% 98%;
 
-  --border: 280 20% 90%;
-  --input: 280 20% 90%;
-  --ring: 275 80% 45%;
+  --border: 220 13% 91%;
+  --input: 220 13% 91%;
+  --ring: 270 84% 55%;
 
-  --radius: 1rem;
+  --radius: 0.5rem;
 
   --chart-1: 12 76% 61%;
   --chart-2: 173 58% 39%;
@@ -81,23 +78,23 @@
 }
 
 .dark {
-  --background: 280 50% 5%;
+  --background: 220 13% 11%;
   --foreground: 0 0% 98%;
 
-  --card: 280 40% 8%;
+  --card: 220 13% 16%;
   --card-foreground: 0 0% 98%;
 
-  --popover: 280 40% 8%;
+  --popover: 220 13% 16%;
   --popover-foreground: 0 0% 98%;
 
-  --primary: 275 80% 55%;
+  --primary: 270 84% 55%;
   --primary-foreground: 0 0% 100%;
 
   --secondary: 45 95% 55%;
   --secondary-foreground: 30 50% 15%;
 
-  --muted: 280 30% 15%;
-  --muted-foreground: 280 10% 65%;
+  --muted: 220 13% 23%;
+  --muted-foreground: 220 9% 64%;
 
   --accent: 340 85% 55%;
   --accent-foreground: 0 0% 100%;
@@ -105,9 +102,9 @@
   --destructive: 0 62.8% 30.6%;
   --destructive-foreground: 0 0% 98%;
 
-  --border: 280 30% 20%;
-  --input: 280 30% 20%;
-  --ring: 275 80% 55%;
+  --border: 220 13% 23%;
+  --input: 220 13% 23%;
+  --ring: 270 84% 55%;
 }
 
 @layer base {
