@@ -9,7 +9,6 @@ import { FAQ } from "@/components/faq";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
 import { ScrollToTop } from "@/components/scroll-to-top";
-import { StickyWhatsApp } from "@/components/sticky-whatsapp";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Phone, Mail, ExternalLink, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -245,9 +244,6 @@ export default function Home() {
 
       {/* Scroll to Top */}
       <ScrollToTop />
-
-      {/* Sticky WhatsApp Button */}
-      <StickyWhatsApp />
     </div>
   );
 }
