@@ -1,7 +1,8 @@
 import { Hero } from "@/components/hero";
 import { Features } from "@/components/features";
 import { PricingCard } from "@/components/pricing-card";
-import { Phone, MapPin, Mail, Instagram, Facebook } from "lucide-react";
+import { Globe, Phone, MapPin, Mail, Github, ExternalLink } from "lucide-react";
+import { Button } from "@/components/ui/button";
 
 const plans = [
   {
@@ -9,8 +10,7 @@ const plans = [
     speed: "200 Mbps",
     originalSpeed: "100 Mbps",
     price: "233.100",
-    isHot: true,
-    features: ["Ideal untuk 3-5 perangkat", "Streaming HD Lancar", "Browsing Cepat", "Free Upgrade 6 Bulan"],
+    features: ["Streaming HD", "Browsing cepat", "Free upgrade 6 bulan", "Ideal 3-5 perangkat"],
   },
   {
     name: "VELO",
@@ -18,119 +18,189 @@ const plans = [
     originalSpeed: "150 Mbps",
     price: "277.500",
     isPopular: true,
-    isHot: true,
-    features: ["Ideal untuk 5-8 perangkat", "Streaming 4K Tanpa Buffering", "Gaming Stabil", "Free Upgrade 6 Bulan"],
+    features: ["Streaming 4K", "Gaming stabil", "Free upgrade 6 bulan", "Ideal 5-8 perangkat"],
   },
   {
     name: "NEXUS",
     speed: "400 Mbps",
     originalSpeed: "300 Mbps",
     price: "333.000",
-    isHot: true,
-    features: ["Ideal untuk 8-12 perangkat", "Streaming 4K Multi-Device", "Gaming Kompetitif", "Free Upgrade 6 Bulan"],
+    features: ["Multi-streaming 4K", "Gaming kompetitif", "Free upgrade 6 bulan", "Ideal 8-12 perangkat"],
   },
   {
     name: "PRIME",
     speed: "500 Mbps",
     price: "555.000",
-    features: ["Ideal untuk Smart Home", "Streaming 8K Lancar", "Upload File Besar Cepat", "Prioritas Jaringan"],
+    features: ["Smart home ready", "Streaming 8K", "Upload file besar", "Prioritas jaringan"],
   },
   {
     name: "WONDER",
     speed: "750 Mbps",
     price: "721.000",
-    features: ["Ultra High Speed", "Ideal untuk Content Creator", "Live Streaming 4K", "Jaminan Kualitas"],
+    features: ["Ultra high speed", "Content creator", "Live streaming 4K", "Jaminan kualitas"],
   },
   {
     name: "ULTRA",
     speed: "1 Gbps",
     price: "943.500",
-    features: ["Kecepatan Maksimal", "Tanpa Kompromi", "Bisnis & Pro", "VIP Support"],
+    features: ["Kecepatan maksimal", "Tanpa kompromi", "Bisnis & profesional", "VIP support"],
   },
 ];
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-background font-sans">
+    <div className="min-h-screen bg-background">
+      {/* Header */}
+      <header className="sticky top-0 z-50 border-b border-border/50 bg-background/95 backdrop-blur-sm">
+        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-2">
+            <div className="h-8 w-8 rounded-lg bg-primary text-primary-foreground flex items-center justify-center font-bold">
+              MR
+            </div>
+            <div>
+              <h1 className="font-bold text-lg">MyRepublic</h1>
+              <p className="text-xs text-muted-foreground">Kebumen</p>
+            </div>
+          </div>
+          <nav className="hidden md:flex items-center gap-8 text-sm">
+            <a href="#pricing" className="hover:text-primary transition-colors">Paket</a>
+            <a href="#features" className="hover:text-primary transition-colors">Keunggulan</a>
+            <a href="#about" className="hover:text-primary transition-colors">Tentang</a>
+          </nav>
+        </div>
+      </header>
+
       <Hero />
-      
-      <section id="pricing" className="py-24 container mx-auto px-4">
-        <div className="text-center mb-16">
-          <span className="text-primary font-bold tracking-wider uppercase text-sm mb-2 block">Pilihan Paket</span>
-          <h2 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
-            Internet Only
+
+      {/* Pricing Section */}
+      <section id="pricing" className="py-16 container mx-auto px-4">
+        <div className="text-center mb-12">
+          <p className="text-primary font-bold text-sm mb-2">PILIHAN PAKET</p>
+          <h2 className="text-4xl font-bold mb-4">
+            Paket Internet MyRepublic
           </h2>
-          <p className="text-muted-foreground text-lg">
+          <p className="text-muted-foreground">
             Harga sudah termasuk PPN & Flat selama 24 bulan
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
           {plans.map((plan, index) => (
             <PricingCard key={index} plan={plan} index={index} />
           ))}
         </div>
       </section>
 
-      <Features />
+      {/* Features Section */}
+      <section id="features">
+        <Features />
+      </section>
 
-      <section className="py-20 bg-primary text-primary-foreground relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
-        <div className="container mx-auto px-4 relative z-10 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-8">Siap Berlangganan?</h2>
-          <div className="bg-white/10 backdrop-blur-md rounded-3xl p-8 max-w-4xl mx-auto border border-white/20">
-            <div className="grid md:grid-cols-3 gap-8 text-center md:text-left">
-              <div className="flex flex-col items-center md:items-start">
-                <div className="h-12 w-12 bg-white rounded-full flex items-center justify-center text-primary mb-4">
-                  <Phone className="h-6 w-6" />
+      {/* About Section */}
+      <section id="about" className="py-16 bg-muted/30">
+        <div className="container mx-auto px-4">
+          <div className="grid md:grid-cols-2 gap-12">
+            <div>
+              <h2 className="text-3xl font-bold mb-6">Tentang Kami</h2>
+              <div className="space-y-4 text-muted-foreground">
+                <p>
+                  <strong className="text-foreground">MyRepublic Kebumen</strong> adalah mitra resmi penyedia internet fiber optic terpercaya di Kebumen.
+                </p>
+                <p>
+                  Kami menyediakan solusi internet berkualitas tinggi dengan teknologi terdepan dan harga yang kompetitif untuk rumah dan bisnis Anda.
+                </p>
+                <div className="pt-4 space-y-3 text-sm">
+                  <div>
+                    <p className="font-bold text-foreground">Dikelola oleh:</p>
+                    <p>Account Executive Cabang Kebumen</p>
+                  </div>
                 </div>
-                <h3 className="font-bold text-lg mb-1">Hubungi Sales</h3>
-                <p className="text-white/80 text-sm">Konsultasi gratis paket yang cocok untuk Anda.</p>
-                <a href="#" className="mt-4 font-bold underline decoration-yellow-400 decoration-2 underline-offset-4 hover:text-yellow-300">
-                  +62 812-3456-7890
-                </a>
               </div>
-              
-              <div className="flex flex-col items-center md:items-start">
-                 <div className="h-12 w-12 bg-white rounded-full flex items-center justify-center text-primary mb-4">
-                  <MapPin className="h-6 w-6" />
-                </div>
-                <h3 className="font-bold text-lg mb-1">Area Cover</h3>
-                <p className="text-white/80 text-sm">Cek ketersediaan jaringan di lokasi Anda.</p>
-                 <a href="#" className="mt-4 font-bold underline decoration-yellow-400 decoration-2 underline-offset-4 hover:text-yellow-300">
-                  Cek Area Kebumen
-                </a>
+            </div>
+
+            <div className="space-y-6">
+              <div>
+                <h3 className="font-bold mb-4 flex items-center gap-2">
+                  <Phone className="h-5 w-5 text-primary" />
+                  Hubungi Kami
+                </h3>
+                <Button 
+                  onClick={() => window.open('https://wa.me/6283128613838', '_blank')}
+                  className="w-full bg-primary hover:bg-primary/90 font-bold mb-2"
+                  size="sm"
+                >
+                  Chat WhatsApp: +62 831-2861-3838
+                </Button>
               </div>
 
-               <div className="flex flex-col items-center md:items-start">
-                 <div className="h-12 w-12 bg-white rounded-full flex items-center justify-center text-primary mb-4">
-                  <Mail className="h-6 w-6" />
+              <div>
+                <h3 className="font-bold mb-4 flex items-center gap-2">
+                  <Globe className="h-5 w-5 text-primary" />
+                  Website Resmi
+                </h3>
+                <div className="space-y-2 text-sm">
+                  <Button 
+                    variant="outline" 
+                    size="sm"
+                    className="w-full justify-start"
+                    onClick={() => window.open('https://www.myrepublic.co.id', '_blank')}
+                  >
+                    <ExternalLink className="h-4 w-4 mr-2" />
+                    www.myrepublic.co.id
+                  </Button>
+                  <Button 
+                    variant="outline" 
+                    size="sm"
+                    className="w-full justify-start"
+                    onClick={() => window.open('https://wifiterbaikkebumen.online', '_blank')}
+                  >
+                    <ExternalLink className="h-4 w-4 mr-2" />
+                    wifiterbaikkebumen.online
+                  </Button>
                 </div>
-                <h3 className="font-bold text-lg mb-1">Email Kami</h3>
-                <p className="text-white/80 text-sm">Pertanyaan seputar layanan dan teknis.</p>
-                 <a href="#" className="mt-4 font-bold underline decoration-yellow-400 decoration-2 underline-offset-4 hover:text-yellow-300">
-                  sales@myrepublic.co.id
-                </a>
+              </div>
+
+              <div>
+                <h3 className="font-bold mb-4 flex items-center gap-2">
+                  <MapPin className="h-5 w-5 text-primary" />
+                  Layanan
+                </h3>
+                <p className="text-sm text-muted-foreground">
+                  Tersedia di seluruh wilayah Kebumen dan sekitarnya
+                </p>
               </div>
             </div>
           </div>
         </div>
       </section>
 
-      <footer className="bg-slate-950 text-slate-400 py-12 border-t border-slate-900">
+      {/* Footer */}
+      <footer className="border-t border-border/50 bg-muted/30 py-8">
         <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-6">
+          <div className="grid md:grid-cols-3 gap-8 mb-8">
             <div>
-              <h4 className="text-2xl font-bold text-white mb-2 font-display italic">MyRepublic</h4>
-              <p className="text-sm">Authorized Partner Kebumen</p>
+              <h4 className="font-bold mb-4">MyRepublic Kebumen</h4>
+              <p className="text-sm text-muted-foreground">
+                Partner resmi penyedia internet fiber optic terbaik di Kebumen.
+              </p>
             </div>
-            <div className="flex gap-4">
-               <a href="#" className="hover:text-white transition-colors"><Instagram className="h-6 w-6" /></a>
-               <a href="#" className="hover:text-white transition-colors"><Facebook className="h-6 w-6" /></a>
+            <div>
+              <h4 className="font-bold mb-4">Kontak</h4>
+              <p className="text-sm text-muted-foreground">
+                WhatsApp: +62 831-2861-3838<br />
+                Tersedia 24/7
+              </p>
+            </div>
+            <div>
+              <h4 className="font-bold mb-4">Info</h4>
+              <p className="text-sm text-muted-foreground">
+                Anggota: Sinarmas<br />
+                Cabang Kebumen
+              </p>
             </div>
           </div>
-          <div className="mt-8 pt-8 border-t border-slate-900 text-center text-sm">
-            &copy; 2025 MyRepublic Kebumen Partner. All rights reserved.
+          <div className="pt-8 border-t border-border/50 text-center text-sm text-muted-foreground">
+            &copy; 2025 MyRepublic Kebumen. All rights reserved.
           </div>
         </div>
       </footer>
