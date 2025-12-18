@@ -9,6 +9,7 @@ import { FAQ } from "@/components/faq";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
 import { ScrollToTop } from "@/components/scroll-to-top";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { Phone, Mail, ExternalLink, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
@@ -91,10 +92,13 @@ export default function Home() {
               <p className="text-xs text-muted-foreground font-medium">Cabang Kebumen</p>
             </div>
           </div>
-          <nav className="hidden md:flex items-center gap-8 text-sm">
-            <a href="#pricing" className="hover:text-primary transition-colors font-medium">Paket</a>
-            <a href="#faq" className="hover:text-primary transition-colors font-medium">FAQ</a>
-            <a href="#about" className="hover:text-primary transition-colors font-medium">Tentang</a>
+          <nav className="flex items-center gap-4">
+            <div className="hidden md:flex items-center gap-8 text-sm">
+              <a href="#pricing" className="hover:text-primary transition-colors font-medium">Paket</a>
+              <a href="#faq" className="hover:text-primary transition-colors font-medium">FAQ</a>
+              <a href="#about" className="hover:text-primary transition-colors font-medium">Tentang</a>
+            </div>
+            <ThemeToggle />
           </nav>
         </div>
       </header>
