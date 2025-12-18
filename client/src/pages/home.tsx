@@ -7,6 +7,7 @@ import { HowToOrder } from "@/components/how-to-order";
 import { Testimonials } from "@/components/testimonials";
 import { FAQ } from "@/components/faq";
 import { CTASection } from "@/components/cta-section";
+import { Footer } from "@/components/footer";
 import { Phone, Mail, ExternalLink, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@assets/MyRepublic_NEW_LOGO_(September_2023)_Logo_MyRepublic_Horizonta_1766024513372.png";
@@ -198,35 +199,7 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="border-t border-border/50 bg-muted/30 py-8">
-        <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-3 gap-8 mb-8">
-            <div>
-              <h4 className="font-bold mb-4">MyRepublic Kebumen</h4>
-              <p className="text-sm text-muted-foreground">
-                Partner resmi penyedia internet fiber optic terbaik di Kebumen dengan teknologi 100% fiber optic dan unlimited internet.
-              </p>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Kontak</h4>
-              <p className="text-sm text-muted-foreground">
-                WhatsApp: +62 831-2861-3838<br />
-                Tersedia 24/7
-              </p>
-            </div>
-            <div>
-              <h4 className="font-bold mb-4">Info</h4>
-              <p className="text-sm text-muted-foreground">
-                Anggota: Sinarmas<br />
-                Cabang Kebumen
-              </p>
-            </div>
-          </div>
-          <div className="pt-8 border-t border-border/50 text-center text-sm text-muted-foreground">
-            &copy; 2025 MyRepublic Kebumen. All rights reserved.
-          </div>
-        </div>
-      </footer>
+      <Footer />
     </div>
   );
 }
