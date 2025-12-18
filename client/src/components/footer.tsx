@@ -2,35 +2,11 @@ export function Footer() {
   return (
     <footer className="border-t border-border/50 bg-muted/30 py-12">
       <div className="container mx-auto px-4">
-        <div className="grid md:grid-cols-2 gap-12 mb-12">
-          <div>
-            <h4 className="font-bold mb-4">MyRepublic Kebumen</h4>
-            <p className="text-sm text-muted-foreground">
-              Partner resmi penyedia internet fiber optic terbaik di Kebumen dengan teknologi 100% fiber optic dan unlimited internet.
-            </p>
-          </div>
-          <div>
-            <h4 className="font-bold mb-4">Link Cepat</h4>
-            <div className="space-y-2 text-sm">
-              <a 
-                href="https://www.myrepublic.co.id" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="text-primary hover:text-primary/80 transition-colors"
-              >
-                www.myrepublic.co.id
-              </a>
-              <br />
-              <a 
-                href="https://wifiterbaikkebumen.online" 
-                target="_blank" 
-                rel="noopener noreferrer" 
-                className="text-primary hover:text-primary/80 transition-colors"
-              >
-                wifiterbaikkebumen.online
-              </a>
-            </div>
-          </div>
+        <div className="mb-12">
+          <h4 className="font-bold mb-4">MyRepublic Kebumen</h4>
+          <p className="text-sm text-muted-foreground max-w-2xl">
+            Partner resmi penyedia internet fiber optic terbaik di Kebumen dengan teknologi 100% fiber optic dan unlimited internet.
+          </p>
         </div>
         
         <div className="pt-8 border-t border-border/50">
