@@ -1,7 +1,12 @@
 import { Hero } from "@/components/hero";
+import { Stats } from "@/components/stats";
 import { Features } from "@/components/features";
 import { PricingCard } from "@/components/pricing-card";
-import { Phone, MapPin, Mail, ExternalLink } from "lucide-react";
+import { HowToOrder } from "@/components/how-to-order";
+import { Testimonials } from "@/components/testimonials";
+import { FAQ } from "@/components/faq";
+import { CTASection } from "@/components/cta-section";
+import { Phone, Mail, ExternalLink, MapPin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@assets/MyRepublic_NEW_LOGO_(September_2023)_Logo_MyRepublic_Horizonta_1766024513372.png";
 
@@ -63,12 +68,14 @@ export default function Home() {
           <nav className="hidden md:flex items-center gap-8 text-sm">
             <a href="#pricing" className="hover:text-primary transition-colors">Paket</a>
             <a href="#features" className="hover:text-primary transition-colors">Keunggulan</a>
+            <a href="#how" className="hover:text-primary transition-colors">Cara Pesan</a>
             <a href="#about" className="hover:text-primary transition-colors">Tentang</a>
           </nav>
         </div>
       </header>
 
       <Hero />
+      <Stats />
 
       {/* Pricing Section */}
       <section id="pricing" className="py-16 container mx-auto px-4">
@@ -93,6 +100,20 @@ export default function Home() {
       <section id="features">
         <Features />
       </section>
+
+      {/* How to Order Section */}
+      <section id="how">
+        <HowToOrder />
+      </section>
+
+      {/* Testimonials Section */}
+      <Testimonials />
+
+      {/* FAQ Section */}
+      <FAQ />
+
+      {/* CTA Section */}
+      <CTASection />
 
       {/* About Section */}
       <section id="about" className="py-16 bg-muted/30">
