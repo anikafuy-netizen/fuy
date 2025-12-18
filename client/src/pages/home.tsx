@@ -171,10 +171,10 @@ export default function Home() {
               <h2 className="text-3xl font-bold mb-6">Tentang Kami</h2>
               <div className="space-y-4 text-muted-foreground">
                 <p>
-                  <strong className="text-foreground">MyRepublic Kebumen</strong> adalah mitra resmi penyedia internet fiber optic terpercaya di Kebumen.
+                  <strong className="text-foreground">MyRepublic Kebumen</strong> adalah partner resmi untuk kebutuhan koneksi internet modern di Kebumen.
                 </p>
                 <p>
-                  Kami menyediakan solusi internet berkualitas tinggi dengan teknologi terdepan dan harga yang kompetitif untuk rumah dan bisnis Anda. Komitmen kami adalah memberikan layanan terbaik dengan 100% fiber optic dan unlimited internet.
+                  Kami menghadirkan solusi fiber optic berkualitas premium dengan harga terjangkau untuk keluarga dan bisnis Anda. Komitmen kami sederhana: internet super cepat tanpa kompromi.
                 </p>
               </div>
             </div>
@@ -187,7 +187,7 @@ export default function Home() {
                 </h3>
                 <div className="space-y-3 text-sm">
                   <div>
-                    <p className="text-muted-foreground mb-2">Hubungi Account Executive Resmi:</p>
+                    <p className="text-muted-foreground mb-2">Hubungi tim kami:</p>
                     <a 
                       href="https://wa.me/6283128613838"
                       target="_blank"
@@ -199,10 +199,10 @@ export default function Home() {
                   </div>
                   <div className="pt-2 border-t border-border/50">
                     <p className="text-xs text-muted-foreground">
-                      ⏰ Jam layanan: 08:00 - 21:00 (Setiap hari)
+                      ⏰ 08:00 - 21:00 setiap hari
                     </p>
                     <p className="text-xs text-muted-foreground mt-1">
-                      📍 Cabang Kebumen - Member of Sinarmas
+                      📍 Cabang Kebumen | Member of Sinarmas
                     </p>
                   </div>
                 </div>

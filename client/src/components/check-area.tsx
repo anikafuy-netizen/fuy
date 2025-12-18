@@ -12,12 +12,12 @@ export function CheckArea() {
           className="max-w-2xl mx-auto"
         >
           <div className="text-center mb-8">
-            <p className="text-primary font-bold text-sm mb-2">CEK KETERSEDIAAN</p>
+            <p className="text-primary font-bold text-sm mb-2">CAKUPAN JARINGAN</p>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">
-              Apakah Area Anda Sudah Tercover?
+              Jangkauan MyRepublic di Area Anda
             </h2>
             <p className="text-muted-foreground">
-              Untuk memastikan jaringan MyRepublic tersedia di lokasi Anda, silakan hubungi Account Executive resmi. Pengecekan dilakukan langsung ke sistem.
+              Hubungi tim kami untuk verifikasi ketersediaan jaringan di lokasi Anda. Pengecekan real-time langsung dari database.
             </p>
           </div>
 
@@ -70,7 +70,7 @@ export function CheckArea() {
             viewport={{ once: true }}
             className="text-xs text-muted-foreground text-center mt-6"
           >
-            Account Executive: +62 831-2861-3838 (Siap membantu jam 08:00 - 21:00)
+            Tim kami: +62 831-2861-3838 (08:00 - 21:00 setiap hari)
           </motion.p>
         </motion.div>
       </div>
