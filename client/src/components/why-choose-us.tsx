@@ -2,12 +2,12 @@ import { motion } from "framer-motion";
 import { Check, X } from "lucide-react";
 
 const comparison = [
-  { feature: "Teknologi Fiber Optic 100%", myrepublic: true, others: false },
-  { feature: "Unlimited Internet (Tanpa FUP)", myrepublic: true, others: false },
-  { feature: "Simetris 1:1 Upload/Download", myrepublic: true, others: false },
-  { feature: "Gratis Instalasi", myrepublic: true, others: false },
-  { feature: "Support 24/7", myrepublic: true, others: true },
-  { feature: "Harga Kompetitif", myrepublic: true, others: false },
+  { feature: "Teknologi Fiber Optic", myrepublic: "100%", others: "Sebagian" },
+  { feature: "Unlimited Data (Tanpa FUP)", myrepublic: "Ya", others: "Terbatas" },
+  { feature: "Simetris 1:1 Upload/Download", myrepublic: "Ya", others: "Tidak" },
+  { feature: "Gratis Instalasi", myrepublic: "Ya", others: "Berbayar" },
+  { feature: "Support 24/7", myrepublic: "Ya", others: "Ya" },
+  { feature: "Harga Kompetitif", myrepublic: "Terjangkau", others: "Lebih Mahal" },
 ];
 
 export function WhyChooseUs() {
@@ -19,7 +19,7 @@ export function WhyChooseUs() {
           Mengapa Memilih MyRepublic?
         </h2>
         <p className="text-muted-foreground max-w-2xl mx-auto">
-          Bandingkan fitur MyRepublic dengan provider lainnya dan lihat perbedaannya.
+          Bandingkan fitur MyRepublic dengan provider ISP lainnya di Kebumen.
         </p>
       </div>
 
@@ -50,25 +50,24 @@ export function WhyChooseUs() {
                 >
                   <td className="py-4 px-4 font-medium">{item.feature}</td>
                   <td className="py-4 px-4 text-center">
-                    {item.myrepublic ? (
-                      <div className="flex justify-center">
-                        <div className="h-6 w-6 rounded-full bg-green-500/10 flex items-center justify-center">
-                          <Check className="h-4 w-4 text-green-600" />
-                        </div>
+                    <span className="inline-flex items-center justify-center gap-2">
+                      <div className="h-5 w-5 rounded-full bg-green-500/10 flex items-center justify-center">
+                        <Check className="h-3.5 w-3.5 text-green-600" />
                       </div>
-                    ) : (
-                      <X className="h-5 w-5 text-muted-foreground mx-auto" />
-                    )}
+                      <span className="text-sm font-semibold text-foreground">{typeof item.myrepublic === 'string' && item.myrepublic}</span>
+                    </span>
                   </td>
                   <td className="py-4 px-4 text-center">
-                    {item.others ? (
+                    {typeof item.others === 'string' ? (
+                      <span className="text-sm text-muted-foreground">{item.others}</span>
+                    ) : item.others ? (
                       <div className="flex justify-center">
-                        <div className="h-6 w-6 rounded-full bg-green-500/10 flex items-center justify-center">
-                          <Check className="h-4 w-4 text-green-600" />
+                        <div className="h-5 w-5 rounded-full bg-green-500/10 flex items-center justify-center">
+                          <Check className="h-3.5 w-3.5 text-green-600" />
                         </div>
                       </div>
                     ) : (
-                      <X className="h-5 w-5 text-muted-foreground mx-auto" />
+                      <X className="h-5 w-5 text-muted-foreground/50 mx-auto" />
                     )}
                   </td>
                 </motion.tr>
@@ -77,6 +76,17 @@ export function WhyChooseUs() {
           </table>
         </motion.div>
       </div>
+
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        className="mt-12 p-6 rounded-lg bg-primary/5 border border-primary/20"
+      >
+        <p className="text-sm text-muted-foreground text-center">
+          <span className="font-semibold text-foreground">Catatan:</span> Data berdasarkan riset pasar provider ISP di Kebumen per Desember 2025. Harga dan fitur dapat berubah sewaktu-waktu.
+        </p>
+      </motion.div>
     </section>
   );
 }
