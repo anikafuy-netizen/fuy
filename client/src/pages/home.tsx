@@ -106,24 +106,20 @@ export default function Home() {
 
       <Hero />
       <CheckArea />
-      <LatestOffers />
-
+      
       {/* Pricing Section */}
-      <section id="pricing" className="py-16 container mx-auto px-4">
-        <div className="text-center mb-8">
-          <p className="text-primary font-bold text-sm mb-2">PILIHAN PAKET</p>
-          <h2 className="text-4xl font-bold mb-3">
+      <section id="pricing" className="py-24 container mx-auto px-4">
+        <div className="text-center mb-16">
+          <p className="text-primary font-bold tracking-widest text-xs mb-4 uppercase">Pilihan Paket</p>
+          <h2 className="text-4xl md:text-5xl font-black mb-6 tracking-tight">
             Paket Internet MyRepublic Kebumen
           </h2>
-          <p className="text-muted-foreground mb-2">
-            Harga promo MyRepublic Kebumen sudah termasuk PPN & Flat selama 24 bulan
-          </p>
-          <p className="text-sm text-orange-600 font-semibold bg-orange-50 px-4 py-2 rounded-lg inline-block">
-            ⚠️ Ketersediaan jaringan berbeda di setiap lokasi. Cek area wajib dikonfirmasi langsung oleh Account Executive.
+          <p className="text-gray-500 text-lg max-w-2xl mx-auto leading-relaxed">
+            Koneksi ultra-cepat dengan harga flat selama 24 bulan. Tanpa biaya instalasi untuk warga Kebumen.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
           {displayedPlans.map((plan, index) => (
             <PricingCard key={index} plan={plan} index={index} />
           ))}
@@ -139,28 +135,20 @@ export default function Home() {
               onClick={() => setShowAllPlans(true)}
               variant="outline"
               size="lg"
-              className="border-2"
+              className="rounded-full px-10 h-14 font-bold border-2"
             >
-              Lihat Semua Paket (6 Paket)
+              Lihat Semua Paket
             </Button>
           </motion.div>
         )}
       </section>
 
-      {/* Features Section */}
-      <section>
-        <Features />
-      </section>
-
-      {/* Awards Section */}
-      <Awards />
-
-      {/* FAQ Section */}
+      <Features />
+      
       <section id="faq">
         <FAQ />
       </section>
 
-      {/* CTA Section */}
       <CTASection />
 
       {/* About Section */}
