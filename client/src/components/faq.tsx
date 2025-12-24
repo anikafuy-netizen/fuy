@@ -25,19 +25,19 @@ export function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="py-24 bg-[#0a0a0c] border-t border-white/5">
+    <section className="py-32 bg-[#fafafc] border-t border-gray-100">
       <div className="container mx-auto px-4">
-        <div className="text-center mb-16">
-          <p className="text-primary font-bold tracking-[0.2em] text-xs mb-4">COMMON INQUIRIES</p>
-          <h2 className="text-4xl md:text-5xl font-black text-white mb-6">
+        <div className="text-center mb-20">
+          <p className="text-primary font-black tracking-[0.3em] text-xs mb-5 uppercase">Common Inquiries</p>
+          <h2 className="text-5xl md:text-6xl font-black text-[#1a1a1a] mb-8 tracking-tighter">
             FAQ MyRepublic Kebumen
           </h2>
-          <p className="text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
-            Informasi lengkap seputar pemasangan <span className="text-white font-medium">WiFi Kebumen</span> untuk kebutuhan Anda.
+          <p className="text-gray-500 max-w-2xl mx-auto text-xl leading-relaxed font-light">
+            Informasi lengkap seputar pemasangan <span className="text-primary font-bold">WiFi Kebumen</span> untuk kebutuhan Anda.
           </p>
         </div>
 
-        <div className="max-w-4xl mx-auto space-y-4">
+        <div className="max-w-4xl mx-auto space-y-6">
           {faqs.map((faq, index) => (
             <motion.div
               key={index}
@@ -45,15 +45,15 @@ export function FAQ() {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ delay: index * 0.05 }}
               viewport={{ once: true }}
-              className="bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all"
+              className="bg-white border border-gray-100 rounded-[2rem] overflow-hidden hover:shadow-2xl hover:shadow-gray-200/50 transition-all duration-500"
             >
               <button
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
-                className="w-full p-6 flex items-center justify-between text-left font-bold text-lg text-white group"
+                className="w-full p-8 flex items-center justify-between text-left font-black text-xl text-[#1a1a1a] group"
               >
                 <span>{faq.question}</span>
-                <div className={`h-8 w-8 rounded-full bg-white/5 flex items-center justify-center transition-all ${openIndex === index ? "bg-primary rotate-180" : "group-hover:bg-white/10"}`}>
-                  <ChevronDown className={`h-5 w-5 transition-colors ${openIndex === index ? "text-white" : "text-primary"}`} />
+                <div className={`h-12 w-12 rounded-full bg-gray-50 flex items-center justify-center transition-all duration-500 ${openIndex === index ? "bg-primary rotate-180" : "group-hover:bg-primary/5"}`}>
+                  <ChevronDown className={`h-6 w-6 transition-colors duration-500 ${openIndex === index ? "text-white" : "text-primary"}`} />
                 </div>
               </button>
               {openIndex === index && (
@@ -61,7 +61,7 @@ export function FAQ() {
                   initial={{ opacity: 0, height: 0 }}
                   animate={{ opacity: 1, height: "auto" }}
                   exit={{ opacity: 0, height: 0 }}
-                  className="px-6 pb-6 text-gray-400 leading-relaxed border-t border-white/5 pt-4"
+                  className="px-8 pb-8 text-gray-500 text-lg leading-relaxed font-light border-t border-gray-50 pt-6"
                 >
                   {faq.answer}
                 </motion.div>

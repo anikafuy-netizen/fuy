@@ -82,15 +82,15 @@ export default function Home() {
   const displayedPlans = showAllPlans ? allPlans : plans;
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="min-h-screen bg-white">
       {/* Header */}
-      <header className="sticky top-0 z-50 border-b border-white/5 bg-black/80 backdrop-blur-xl">
-        <div className="container mx-auto px-4 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-3 cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-            <img src={logo} alt="WiFi Terbaik Kebumen - MyRepublic" className="h-10 md:h-12 brightness-0 invert" />
-            <div className="hidden sm:block border-l border-white/10 pl-3">
-              <p className="text-[10px] text-primary font-bold tracking-widest uppercase">Kebumen Region</p>
-              <p className="text-xs text-white/60 font-medium">Layanan Resmi</p>
+      <header className="sticky top-0 z-50 border-b border-gray-100 bg-white/80 backdrop-blur-2xl">
+        <div className="container mx-auto px-4 py-5 flex items-center justify-between">
+          <div className="flex items-center gap-4 cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
+            <img src={logo} alt="WiFi Terbaik Kebumen - MyRepublic" className="h-10 md:h-14" />
+            <div className="hidden sm:block border-l border-gray-200 pl-4">
+              <p className="text-[10px] text-primary font-black tracking-[0.2em] uppercase">Kebumen Region</p>
+              <p className="text-xs text-gray-400 font-bold uppercase tracking-widest">Official Partner</p>
             </div>
           </div>
           <nav className="flex items-center gap-4">
