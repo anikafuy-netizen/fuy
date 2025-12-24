@@ -1,16 +1,12 @@
 import { Hero } from "@/components/hero";
 import { CheckArea } from "@/components/check-area";
-import { LatestOffers } from "@/components/latest-offers";
-import { Stats } from "@/components/stats";
 import { Features } from "@/components/features";
-import { Awards } from "@/components/awards";
 import { PricingCard } from "@/components/pricing-card";
 import { FAQ } from "@/components/faq";
 import { CTASection } from "@/components/cta-section";
 import { Footer } from "@/components/footer";
 import { ScrollToTop } from "@/components/scroll-to-top";
-import { ThemeToggle } from "@/components/theme-toggle";
-import { Phone, Mail, ExternalLink, MapPin } from "lucide-react";
+import { Phone, Mail, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import logo from "@assets/MyRepublic_NEW_LOGO_(September_2023)_Logo_MyRepublic_Horizonta_1766024513372.png";
@@ -82,96 +78,92 @@ export default function Home() {
   const displayedPlans = showAllPlans ? allPlans : plans;
 
   return (
-    <div className="min-h-screen bg-white">
+    <div className="min-h-screen bg-white font-sans selection:bg-primary/10 selection:text-primary">
       {/* Header */}
       <header className="sticky top-0 z-50 border-b border-gray-100 bg-white/80 backdrop-blur-2xl">
-        <div className="container mx-auto px-4 py-5 flex items-center justify-between">
+        <div className="container mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-4 cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-            <img src={logo} alt="WiFi Terbaik Kebumen - MyRepublic" className="h-10 md:h-14" />
+            <img src={logo} alt="WiFi Terbaik Kebumen - MyRepublic" className="h-10 md:h-12" />
             <div className="hidden sm:block border-l border-gray-200 pl-4">
-              <p className="text-[10px] text-primary font-black tracking-[0.2em] uppercase">Kebumen Region</p>
-              <p className="text-xs text-gray-400 font-bold uppercase tracking-widest">Official Partner</p>
+              <p className="text-[10px] text-primary font-black tracking-[0.2em] uppercase leading-none mb-1">Kebumen Region</p>
+              <p className="text-[10px] text-gray-400 font-bold uppercase tracking-widest leading-none">Official Partner</p>
             </div>
           </div>
-          <nav className="flex items-center gap-4">
-            <div className="hidden md:flex items-center gap-8 text-sm">
-              <a href="#pricing" className="hover:text-primary transition-colors font-medium">Paket</a>
-              <a href="#faq" className="hover:text-primary transition-colors font-medium">FAQ</a>
-              <a href="#about" className="hover:text-primary transition-colors font-medium">Tentang</a>
+          <nav className="flex items-center gap-8">
+            <div className="hidden md:flex items-center gap-8">
+              <a href="#pricing" className="text-gray-500 hover:text-primary transition-colors font-black uppercase tracking-[0.2em] text-[10px]">Paket</a>
+              <a href="#faq" className="text-gray-500 hover:text-primary transition-colors font-black uppercase tracking-[0.2em] text-[10px]">FAQ</a>
+              <a href="#about" className="text-gray-500 hover:text-primary transition-colors font-black uppercase tracking-[0.2em] text-[10px]">Tentang</a>
             </div>
-            <ThemeToggle />
+            <Button 
+              size="sm"
+              onClick={() => window.open("https://wa.me/6283128613838", "_blank")}
+              className="rounded-full bg-[#1a1a1a] hover:bg-black text-white px-8 font-black text-[10px] uppercase tracking-widest h-11"
+            >
+              Cek Area
+            </Button>
           </nav>
         </div>
       </header>
 
       <Hero />
       <CheckArea />
-      <LatestOffers />
 
       {/* Pricing Section */}
-      <section id="pricing" className="py-16 container mx-auto px-4">
-        <div className="text-center mb-8">
-          <p className="text-primary font-bold text-sm mb-2">PILIHAN PAKET</p>
-          <h2 className="text-4xl font-bold mb-3">
-            Paket Internet MyRepublic Kebumen
-          </h2>
-          <p className="text-muted-foreground mb-2">
-            Harga promo MyRepublic Kebumen sudah termasuk PPN & Flat selama 24 bulan
-          </p>
-          <p className="text-sm text-orange-600 font-semibold bg-orange-50 px-4 py-2 rounded-lg inline-block">
-            ⚠️ Ketersediaan jaringan berbeda di setiap lokasi. Cek area wajib dikonfirmasi langsung oleh Account Executive.
-          </p>
-        </div>
+      <section id="pricing" className="py-32 bg-white">
+        <div className="container mx-auto px-6">
+          <div className="text-center mb-24">
+            <p className="text-primary font-black tracking-[0.4em] text-[10px] mb-6 uppercase">Pilihan Paket</p>
+            <h2 className="text-5xl md:text-7xl font-black text-[#1a1a1a] mb-8 tracking-tighter">
+              Internet Cepat Kebumen
+            </h2>
+            <p className="text-gray-500 text-xl max-w-2xl mx-auto leading-relaxed font-light">
+              Harga promo MyRepublic Kebumen sudah termasuk PPN & Flat selama 24 bulan.
+            </p>
+          </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 mb-8">
-          {displayedPlans.map((plan, index) => (
-            <PricingCard key={index} plan={plan} index={index} />
-          ))}
-        </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 mb-20">
+            {displayedPlans.map((plan, index) => (
+              <PricingCard key={index} plan={plan} index={index} />
+            ))}
+          </div>
 
-        {!showAllPlans && (
-          <motion.div
-            initial={{ opacity: 0, y: 10 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="text-center"
-          >
-            <Button 
-              onClick={() => setShowAllPlans(true)}
-              variant="outline"
-              size="lg"
-              className="border-2"
+          {!showAllPlans && (
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="text-center"
             >
-              Lihat Semua Paket (6 Paket)
-            </Button>
-          </motion.div>
-        )}
+              <Button 
+                onClick={() => setShowAllPlans(true)}
+                variant="outline"
+                className="rounded-full px-12 h-16 font-black text-xs uppercase tracking-[0.2em] border-2 hover:bg-gray-50 transition-all"
+              >
+                Lihat Semua Paket
+              </Button>
+            </motion.div>
+          )}
+        </div>
       </section>
 
-      {/* Features Section */}
-      <section>
-        <Features />
-      </section>
+      <Features />
 
-      {/* Awards Section */}
-      <Awards />
-
-      {/* FAQ Section */}
       <section id="faq">
         <FAQ />
       </section>
 
-      {/* CTA Section */}
       <CTASection />
 
       {/* About Section */}
-      <section id="about" className="py-16 bg-muted/30">
-        <div className="container mx-auto px-4">
-          <div className="grid md:grid-cols-2 gap-12">
+      <section id="about" className="py-32 bg-white border-t border-gray-100">
+        <div className="container mx-auto px-6">
+          <div className="grid lg:grid-cols-2 gap-24 items-center">
             <div>
-              <h2 className="text-3xl font-bold mb-6">Tentang Kami</h2>
-              <div className="space-y-4 text-muted-foreground">
+              <p className="text-primary font-black tracking-[0.4em] text-[10px] mb-6 uppercase">Official Presence</p>
+              <h2 className="text-5xl md:text-6xl font-black text-[#1a1a1a] mb-10 tracking-tighter">Tentang Kami</h2>
+              <div className="space-y-8 text-xl text-gray-500 font-light leading-relaxed">
                 <p>
-                  <strong className="text-foreground">MyRepublic Kebumen</strong> adalah partner resmi untuk kebutuhan koneksi internet modern di Kebumen.
+                  <strong className="text-[#1a1a1a] font-black">MyRepublic Kebumen</strong> adalah partner resmi untuk kebutuhan koneksi internet modern di Kebumen.
                 </p>
                 <p>
                   Kami menghadirkan solusi fiber optic berkualitas premium dengan harga terjangkau untuk keluarga dan bisnis Anda. Komitmen kami sederhana: internet super cepat tanpa kompromi.
@@ -179,58 +171,61 @@ export default function Home() {
               </div>
             </div>
 
-            <div className="space-y-6">
-              <div>
-                <h3 className="font-bold mb-4 flex items-center gap-2">
-                  <Phone className="h-5 w-5 text-primary" />
-                  Kontak Kami
+            <div className="grid gap-8">
+              <div className="p-10 rounded-[2.5rem] bg-[#fafafc] border border-gray-100">
+                <h3 className="font-black text-xl text-[#1a1a1a] mb-8 flex items-center gap-4">
+                  <div className="h-12 w-12 rounded-2xl bg-primary/10 flex items-center justify-center">
+                    <Phone className="h-6 w-6 text-primary" />
+                  </div>
+                  Hubungi Kami
                 </h3>
-                <div className="space-y-3 text-sm">
+                <div className="space-y-6">
                   <div>
-                    <p className="text-muted-foreground mb-2">Hubungi tim kami:</p>
+                    <p className="text-sm font-bold text-gray-400 uppercase tracking-widest mb-3">WhatsApp Fast Response</p>
                     <a 
                       href="https://wa.me/6283128613838"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="font-semibold text-primary hover:text-primary/80 transition-colors"
+                      className="text-3xl font-black text-[#1a1a1a] hover:text-primary transition-colors block"
                     >
-                      WhatsApp: +62 831-2861-3838
+                      +62 831 2861 3838
                     </a>
                   </div>
-                  <div className="pt-2 border-t border-border/50">
-                    <p className="text-xs text-muted-foreground">
-                      ⏰ 08:00 - 21:00 setiap hari
+                  <div className="pt-6 border-t border-gray-200/50">
+                    <p className="text-sm text-gray-500 font-medium">
+                      ⏰ 08:00 - 21:00 (Setiap Hari)
                     </p>
-                    <p className="text-xs text-muted-foreground mt-1">
+                    <p className="text-sm text-gray-500 font-medium mt-1">
                       📍 Cabang Kebumen | Member of Sinarmas
                     </p>
                   </div>
                 </div>
               </div>
 
-              <div>
-                <h3 className="font-bold mb-4 flex items-center gap-2">
-                  <Mail className="h-5 w-5 text-primary" />
-                  Website Resmi
+              <div className="p-10 rounded-[2.5rem] bg-[#fafafc] border border-gray-100">
+                <h3 className="font-black text-xl text-[#1a1a1a] mb-8 flex items-center gap-4">
+                  <div className="h-12 w-12 rounded-2xl bg-primary/10 flex items-center justify-center">
+                    <Mail className="h-6 w-6 text-primary" />
+                  </div>
+                  Link Terkait
                 </h3>
-                <div className="space-y-2 text-sm">
+                <div className="space-y-4">
                   <a 
                     href="https://www.myrepublic.co.id"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-primary hover:text-primary/80 transition-colors inline-flex items-center gap-1"
+                    className="text-lg font-bold text-gray-500 hover:text-primary transition-colors flex items-center gap-2"
                   >
-                    <ExternalLink className="h-3 w-3" />
-                    www.myrepublic.co.id
+                    <ExternalLink className="h-4 w-4" />
+                    myrepublic.co.id
                   </a>
-                  <br />
                   <a 
                     href="https://wifiterbaikkebumen.online"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-primary hover:text-primary/80 transition-colors inline-flex items-center gap-1"
+                    className="text-lg font-bold text-gray-500 hover:text-primary transition-colors flex items-center gap-2"
                   >
-                    <ExternalLink className="h-3 w-3" />
+                    <ExternalLink className="h-4 w-4" />
                     wifiterbaikkebumen.online
                   </a>
                 </div>
@@ -240,10 +235,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Footer */}
       <Footer />
-
-      {/* Scroll to Top */}
       <ScrollToTop />
     </div>
   );
