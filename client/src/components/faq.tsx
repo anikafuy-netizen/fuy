@@ -25,50 +25,50 @@ export function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="py-16 container mx-auto px-4">
-      <div className="text-center mb-12">
-        <p className="text-primary font-bold text-sm mb-2">PERTANYAAN UMUM</p>
-        <h2 className="text-3xl md:text-4xl font-bold mb-4">
-          FAQ
-        </h2>
-        <p className="text-muted-foreground max-w-2xl mx-auto">
-          Jawaban atas pertanyaan yang sering diajukan tentang MyRepublic Kebumen.
-        </p>
-      </div>
+    <section className="py-24 bg-[#0a0a0c] border-t border-white/5">
+      <div className="container mx-auto px-4">
+        <div className="text-center mb-16">
+          <p className="text-primary font-bold tracking-[0.2em] text-xs mb-4">COMMON INQUIRIES</p>
+          <h2 className="text-4xl md:text-5xl font-black text-white mb-6">
+            FAQ MyRepublic Kebumen
+          </h2>
+          <p className="text-gray-400 max-w-2xl mx-auto text-lg leading-relaxed">
+            Informasi lengkap seputar pemasangan <span className="text-white font-medium">WiFi Kebumen</span> untuk kebutuhan Anda.
+          </p>
+        </div>
 
-      <div className="max-w-3xl mx-auto space-y-3">
-        {faqs.map((faq, index) => (
-          <motion.div
-            key={index}
-            initial={{ opacity: 0, y: 10 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            transition={{ delay: index * 0.05 }}
-            viewport={{ once: true }}
-            className="border border-border/50 rounded-lg overflow-hidden"
-          >
-            <button
-              onClick={() => setOpenIndex(openIndex === index ? null : index)}
-              className="w-full p-4 flex items-center justify-between hover:bg-muted/50 transition-colors text-left font-bold"
+        <div className="max-w-4xl mx-auto space-y-4">
+          {faqs.map((faq, index) => (
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, y: 10 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: index * 0.05 }}
+              viewport={{ once: true }}
+              className="bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-white/20 transition-all"
             >
-              <span>{faq.question}</span>
-              <ChevronDown
-                className={`h-5 w-5 text-primary transition-transform flex-shrink-0 ${
-                  openIndex === index ? "rotate-180" : ""
-                }`}
-              />
-            </button>
-            {openIndex === index && (
-              <motion.div
-                initial={{ opacity: 0, height: 0 }}
-                animate={{ opacity: 1, height: "auto" }}
-                exit={{ opacity: 0, height: 0 }}
-                className="px-4 pb-4 text-muted-foreground border-t border-border/50 text-sm"
+              <button
+                onClick={() => setOpenIndex(openIndex === index ? null : index)}
+                className="w-full p-6 flex items-center justify-between text-left font-bold text-lg text-white group"
               >
-                {faq.answer}
-              </motion.div>
-            )}
-          </motion.div>
-        ))}
+                <span>{faq.question}</span>
+                <div className={`h-8 w-8 rounded-full bg-white/5 flex items-center justify-center transition-all ${openIndex === index ? "bg-primary rotate-180" : "group-hover:bg-white/10"}`}>
+                  <ChevronDown className={`h-5 w-5 transition-colors ${openIndex === index ? "text-white" : "text-primary"}`} />
+                </div>
+              </button>
+              {openIndex === index && (
+                <motion.div
+                  initial={{ opacity: 0, height: 0 }}
+                  animate={{ opacity: 1, height: "auto" }}
+                  exit={{ opacity: 0, height: 0 }}
+                  className="px-6 pb-6 text-gray-400 leading-relaxed border-t border-white/5 pt-4"
+                >
+                  {faq.answer}
+                </motion.div>
+              )}
+            </motion.div>
+          ))}
+        </div>
       </div>
     </section>
   );
