@@ -9,12 +9,15 @@ export function Hero() {
 
   return (
     <div className="relative py-24 md:py-44 bg-[#fafafc] overflow-hidden">
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+      {/* Light Premium Background with Subtle Accents */}
+      <div className="absolute inset-0 overflow-hidden">
         <div className="absolute top-[-10%] right-[-10%] w-[600px] h-[600px] bg-primary/5 rounded-full blur-[120px] opacity-60"></div>
         <div className="absolute bottom-[-10%] left-[-10%] w-[600px] h-[600px] bg-primary/5 rounded-full blur-[120px] opacity-40"></div>
+        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/pinstriped-suit.png')] opacity-[0.03]"></div>
       </div>
 
       <div className="container mx-auto px-4 text-center relative z-10">
+        {/* Badge Promo - Light Premium */}
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -28,6 +31,7 @@ export function Hero() {
           </div>
         </motion.div>
 
+        {/* Headline Utama - Ultra Premium Typography */}
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
@@ -40,15 +44,17 @@ export function Hero() {
           </span>
         </motion.h1>
 
+        {/* Subheadline - Premium Copy */}
         <motion.p
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.4, duration: 0.8 }}
-          className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto mb-16 leading-relaxed"
+          className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto mb-16 leading-relaxed font-normal"
         >
-          Layanan internet fiber optic kelas dunia untuk <span className="text-[#1a1a1a] font-bold">warga Kebumen</span>. Nikmati koneksi stabil dan tanpa batas di seluruh area Kota Kebumen.
+          Koneksi fiber optic kelas dunia untuk <span className="text-[#1a1a1a] font-bold">warga Kebumen</span>. Stabil, tanpa batas, dan pelayanan teknisi resmi tercepat di seluruh area Kota Kebumen.
         </motion.p>
 
+        {/* CTA Button - High End Interaction */}
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
@@ -62,30 +68,24 @@ export function Hero() {
           >
             <span className="relative z-10 flex items-center gap-3">
               <MessageCircle className="h-7 w-7 group-hover:rotate-12 transition-transform" />
-              Pasang Sekarang
+              Pasang WiFi Kebumen
             </span>
+            <div className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/10 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700"></div>
           </Button>
         </motion.div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 10 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.8, duration: 0.6 }}
-          className="mt-16 grid grid-cols-3 gap-3 md:gap-12 max-w-2xl mx-auto border-t border-gray-100 pt-12"
+        {/* Subtext CTA */}
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.7, duration: 0.6 }}
+          className="text-base text-gray-400 font-bold mt-12 uppercase tracking-widest"
         >
-          <div className="flex flex-col items-center gap-2">
-            <span className="text-xl md:text-2xl font-black text-[#1a1a1a]">100%</span>
-            <span className="text-[10px] md:text-xs font-bold text-gray-400 uppercase tracking-[0.2em]">Fiber</span>
-          </div>
-          <div className="flex flex-col items-center gap-2">
-            <span className="text-xl md:text-2xl font-black text-[#1a1a1a]">Unlimited</span>
-            <span className="text-[10px] md:text-xs font-bold text-gray-400 uppercase tracking-[0.2em]">No FUP</span>
-          </div>
-          <div className="flex flex-col items-center gap-2">
-            <span className="text-xl md:text-2xl font-black text-[#1a1a1a]">Official</span>
-            <span className="text-[10px] md:text-xs font-bold text-gray-400 uppercase tracking-[0.2em]">AE Kebumen</span>
-          </div>
-        </motion.div>
+          <span className="inline-flex items-center gap-3">
+            <Zap className="h-5 w-5 text-primary" />
+            Teknisi Resmi Area Kebumen
+          </span>
+        </motion.p>
       </div>
     </div>
   );
