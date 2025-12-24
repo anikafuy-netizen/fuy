@@ -87,7 +87,7 @@ export default function Home() {
       <header className="sticky top-0 z-50 border-b border-border/50 bg-background/95 backdrop-blur-sm">
         <div className="container mx-auto px-4 py-3 flex items-center justify-between">
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-            <img src={logo} alt="MyRepublic Logo" className="h-12" />
+            <img src={logo} alt="Logo MyRepublic Kebumen - Internet Cepat" className="h-12" />
             <div className="hidden sm:block">
               <p className="text-xs text-muted-foreground font-medium">Cabang Kebumen</p>
             </div>
@@ -112,10 +112,10 @@ export default function Home() {
         <div className="text-center mb-8">
           <p className="text-primary font-bold text-sm mb-2">PILIHAN PAKET</p>
           <h2 className="text-4xl font-bold mb-3">
-            Paket Internet MyRepublic
+            Paket Internet MyRepublic Kebumen
           </h2>
           <p className="text-muted-foreground mb-2">
-            Harga sudah termasuk PPN & Flat selama 24 bulan
+            Harga promo MyRepublic Kebumen sudah termasuk PPN & Flat selama 24 bulan
           </p>
           <p className="text-sm text-orange-600 font-semibold bg-orange-50 px-4 py-2 rounded-lg inline-block">
             ⚠️ Ketersediaan jaringan berbeda di setiap lokasi. Cek area wajib dikonfirmasi langsung oleh Account Executive.

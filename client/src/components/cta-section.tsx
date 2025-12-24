@@ -13,10 +13,10 @@ export function CTASection() {
           className="text-center text-white max-w-2xl mx-auto"
         >
           <h2 className="text-4xl md:text-5xl font-bold mb-4">
-            Waktunya Upgrade?
+            Waktunya Pasang WiFi MyRepublic Kebumen?
           </h2>
           <p className="text-lg text-white/90 mb-8">
-            Hubungi tim kami sekarang untuk konsultasi gratis, verifikasi area, dan deal eksklusif Anda.
+            Hubungi tim MyRepublic Kebumen sekarang untuk konsultasi gratis, verifikasi area Kebumen, dan deal eksklusif Anda.
           </p>
 
           <div className="mt-12 grid sm:grid-cols-3 gap-6 text-sm">

@@ -4,7 +4,7 @@ import { MessageCircle, Zap } from "lucide-react";
 
 export function Hero() {
   const handleWhatsApp = () => {
-    window.open("https://wa.me/6283128613838?text=Halo%2C%20saya%20ingin%20cek%20area%20tercover%20dan%20paket%20MyRepublic%20di%20Kebumen", "_blank");
+    window.open("https://wa.me/6283128613838?text=Halo%20MyRepublic%20Kebumen%2C%20saya%20ingin%20cek%20area%20tercover%20dan%20paket%20internet%20di%20Kebumen", "_blank");
   };
 
   return (
@@ -39,10 +39,11 @@ export function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.2, duration: 0.8 }}
           className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight mb-4 md:mb-6 leading-tight"
+          data-testid="text-hero-title"
         >
-          <span className="block text-foreground">Internet Fiber MyRepublic</span>
+          <span className="block text-foreground">MyRepublic Kebumen</span>
           <span className="block text-transparent bg-clip-text bg-gradient-to-r from-primary via-primary to-primary/80 mt-2 md:mt-3">
-            Cepat • Stabil • Unlimited
+            Internet Fiber Cepat • Stabil
           </span>
         </motion.h1>
 
@@ -53,7 +54,7 @@ export function Hero() {
           transition={{ delay: 0.4, duration: 0.6 }}
           className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-6 leading-relaxed font-medium"
         >
-          Nikmati internet fiber hingga <span className="text-primary font-bold">1 Gbps</span>, tanpa FUP dan tanpa lemot.
+          Nikmati internet fiber MyRepublic Kebumen hingga <span className="text-primary font-bold">1 Gbps</span>, tanpa FUP dan tanpa lemot untuk warga Kebumen.
           <br />
           <span className="text-foreground">Harga khusus area Kebumen.</span>
         </motion.p>

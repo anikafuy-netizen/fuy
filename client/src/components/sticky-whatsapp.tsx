@@ -21,7 +21,7 @@ export function StickyWhatsApp() {
 
   const handleWhatsApp = () => {
     window.open(
-      "https://wa.me/6283128613838?text=Halo%2C%20saya%20ingin%20cek%20area%20tercover%20dan%20mendaftar%20paket%20MyRepublic%20di%20Kebumen",
+      "https://wa.me/6283128613838?text=Halo%20MyRepublic%20Kebumen%2C%20saya%20ingin%20cek%20area%20tercover%20dan%20mendaftar%20paket%20internet%20di%20Kebumen",
       "_blank"
     );
   };
